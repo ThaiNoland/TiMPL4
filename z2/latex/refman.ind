@@ -1,0 +1,36 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {z2}, \hyperpage{8}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {z2}, \hyperpage{9}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {z2}, \hyperpage{9}
+  \item {getValidKey}
+    \subitem {z2}, \hyperpage{10}
+  \item {getValidOpenText}
+    \subitem {z2}, \hyperpage{10}
+
+  \indexspace
+
+  \item {z2}, \hyperpage{7}
+    \subitem {decrypt}, \hyperpage{8}
+    \subitem {encrypt}, \hyperpage{9}
+    \subitem {getValidCipherText}, \hyperpage{9}
+    \subitem {getValidKey}, \hyperpage{10}
+    \subitem {getValidOpenText}, \hyperpage{10}
+    \subitem {z2}, \hyperpage{8}
+  \item {z2.cpp}, \hyperpage{13}
+  \item {z2.h}, \hyperpage{13}
+
+\end{theindex}

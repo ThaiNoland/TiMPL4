@@ -1,0 +1,196 @@
+\doxysection{Класс Gronsfeld\+Cipher}
+\hypertarget{classGronsfeldCipher}{}\label{classGronsfeldCipher}\index{GronsfeldCipher@{GronsfeldCipher}}
+
+
+Шифрование русскоязычных сообщений методом Гронсфельда  
+
+
+
+
+{\ttfamily \#include $<$z1.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGronsfeldCipher_a5ee6bbdb8e96c2ebb942086847676ca7}\label{classGronsfeldCipher_a5ee6bbdb8e96c2ebb942086847676ca7} 
+{\bfseries Gronsfeld\+Cipher} ()=delete
+\begin{DoxyCompactList}\small\item\em Конструктор без параметров запрещён \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classGronsfeldCipher_a0a94afa00f089bd9150afd7087be16d1}{Gronsfeld\+Cipher}} (const std\+::string \&skey)
+\begin{DoxyCompactList}\small\item\em Конструктор для установки ключа \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classGronsfeldCipher_ac56bebbd13835d54ed00dbced78e1d89}{encrypt}} (const std\+::string \&open\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Зашифровывание \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classGronsfeldCipher_af07cfd828bbed45e1e8726d8eac6e365}{decrypt}} (const std\+::string \&cipher\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Расшифровывание \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classGronsfeldCipher_a4366cc809c80ae0273d39bf251d83943}{get\+Valid\+Key}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Валидация ключа шифрования \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classGronsfeldCipher_afc3010099f76fe7b845dff7a39aecf8b}{get\+Valid\+Open\+Text}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classGronsfeldCipher_a9922c6865253432e4ee96b78f5b49106}{get\+Valid\+Cipher\+Text}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Валидация зашифрованного текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classGronsfeldCipher_a3553058c85dc08d8ee943c66916357ea}\label{classGronsfeldCipher_a3553058c85dc08d8ee943c66916357ea} 
+std\+::string {\bfseries alphabet}
+\begin{DoxyCompactList}\small\item\em Строка, содержащая прописные и строчные буквы русского алфавита \end{DoxyCompactList}\item 
+\Hypertarget{classGronsfeldCipher_a40dfe42ac35fd4bb0c375f29267225fa}\label{classGronsfeldCipher_a40dfe42ac35fd4bb0c375f29267225fa} 
+std\+::vector$<$ int $>$ {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ в числовом виде \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Шифрование русскоязычных сообщений методом Гронсфельда 
+
+Ключ задаётся в конструкторе в виде строки из цифр. Для зашифровывания и расшифровывания предназначены методы encrypt и decrypt. \begin{DoxyWarning}{Предупреждения}
+Реализация предназначена для русского алфавита в кодировке UTF-\/8 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classGronsfeldCipher_a0a94afa00f089bd9150afd7087be16d1}\label{classGronsfeldCipher_a0a94afa00f089bd9150afd7087be16d1} 
+\index{GronsfeldCipher@{GronsfeldCipher}!GronsfeldCipher@{GronsfeldCipher}}
+\index{GronsfeldCipher@{GronsfeldCipher}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{GronsfeldCipher()}{GronsfeldCipher()}}
+{\footnotesize\ttfamily Gronsfeld\+Cipher\+::\+Gronsfeld\+Cipher (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{skey }\end{DoxyParamCaption})}
+
+
+
+Конструктор для установки ключа 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em skey} & Строка, состоящая из цифр \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ пустой, содержит нецифровые символы или вырожден \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classGronsfeldCipher_af07cfd828bbed45e1e8726d8eac6e365}\label{classGronsfeldCipher_af07cfd828bbed45e1e8726d8eac6e365} 
+\index{GronsfeldCipher@{GronsfeldCipher}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::string Gronsfeld\+Cipher\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{cipher\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em cipher\+\_\+text} & Зашифрованный текст. Не должен быть пустой строкой. Должен состоять только из букв русского алфавита. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой, повреждён или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classGronsfeldCipher_ac56bebbd13835d54ed00dbced78e1d89}\label{classGronsfeldCipher_ac56bebbd13835d54ed00dbced78e1d89} 
+\index{GronsfeldCipher@{GronsfeldCipher}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::string Gronsfeld\+Cipher\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{open\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Зашифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em open\+\_\+text} & Открытый текст. Не должен быть пустой строкой. Должен состоять только из букв русского алфавита. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classGronsfeldCipher_a9922c6865253432e4ee96b78f5b49106}\label{classGronsfeldCipher_a9922c6865253432e4ee96b78f5b49106} 
+\index{GronsfeldCipher@{GronsfeldCipher}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::string Gronsfeld\+Cipher\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация зашифрованного текста 
+
+Проверяет шифротекст на пустоту, целостность UTF-\/8 и допустимость символов. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенный зашифрованный текст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой, повреждён или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classGronsfeldCipher_a4366cc809c80ae0273d39bf251d83943}\label{classGronsfeldCipher_a4366cc809c80ae0273d39bf251d83943} 
+\index{GronsfeldCipher@{GronsfeldCipher}!getValidKey@{getValidKey}}
+\index{getValidKey@{getValidKey}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{getValidKey()}{getValidKey()}}
+{\footnotesize\ttfamily std\+::string Gronsfeld\+Cipher\+::get\+Valid\+Key (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация ключа шифрования 
+
+Проверяет строку ключа на пустоту, наличие символов, отличных от цифр, а также на вырожденность (более половины нулей). 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Исходный ключ \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенная строка-\/ключ 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ пустой, содержит не цифры или является вырожденным \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classGronsfeldCipher_afc3010099f76fe7b845dff7a39aecf8b}\label{classGronsfeldCipher_afc3010099f76fe7b845dff7a39aecf8b} 
+\index{GronsfeldCipher@{GronsfeldCipher}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!GronsfeldCipher@{GronsfeldCipher}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::string Gronsfeld\+Cipher\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+Проверяет строку на пустоту, корректность длины UTF-\/8 (кратность 2) и принадлежность каждого символа русскому алфавиту. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенный открытый текст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой, нарушена кодировка или есть недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{z1_8h}{z1.\+h}}\item 
+\mbox{\hyperlink{z1_8cpp}{z1.\+cpp}}\end{DoxyCompactItemize}

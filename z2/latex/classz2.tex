@@ -1,0 +1,193 @@
+\doxysection{Класс z2}
+\hypertarget{classz2}{}\label{classz2}\index{z2@{z2}}
+
+
+Шифрование методом табличной маршрутной перестановки  
+
+
+
+
+{\ttfamily \#include $<$z2.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classz2_ab1fa3e71a20d273395eb229d3cd4a9e2}\label{classz2_ab1fa3e71a20d273395eb229d3cd4a9e2} 
+{\bfseries z2} ()=delete
+\begin{DoxyCompactList}\small\item\em Конструктор без параметров запрещён \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classz2_a592119310c863a3d571227a7258d85c6}{z2}} (int key)
+\begin{DoxyCompactList}\small\item\em Конструктор для установки ключа \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classz2_a57b31d8f4da1e6498829f6b518f24e9d}{encrypt}} (const std\+::string \&open\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Зашифровывание \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classz2_afd7733034ee574cbffe4d886b3197124}{decrypt}} (const std\+::string \&cipher\+\_\+text)
+\begin{DoxyCompactList}\small\item\em Расшифровывание \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classz2_af9c668b71f01afdc4b00237b452e4d6d}{get\+Valid\+Key}} (int k)
+\begin{DoxyCompactList}\small\item\em Валидация ключа (количества столбцов) \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classz2_af5a9878540901d07272468af11befefe}{get\+Valid\+Open\+Text}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Валидация открытого текста \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classz2_a944c2c65ddbf21bc80b028768caa7a23}{get\+Valid\+Cipher\+Text}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Валидация зашифрованного текста \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classz2_a74a2d048d5c6b7278f0ba732ed3f72f0}\label{classz2_a74a2d048d5c6b7278f0ba732ed3f72f0} 
+int {\bfseries columns}
+\begin{DoxyCompactList}\small\item\em Количество столбцов таблицы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Шифрование методом табличной маршрутной перестановки 
+
+В качестве ключа используется количество столбцов таблицы (не менее 2). Маршрут записи\+: по горизонтали слева направо, сверху вниз. Маршрут считывания\+: сверху вниз, справа налево. \begin{DoxyWarning}{Предупреждения}
+Реализация предназначена для русского алфавита в кодировке UTF-\/8 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classz2_a592119310c863a3d571227a7258d85c6}\label{classz2_a592119310c863a3d571227a7258d85c6} 
+\index{z2@{z2}!z2@{z2}}
+\index{z2@{z2}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{z2()}{z2()}}
+{\footnotesize\ttfamily z2\+::z2 (\begin{DoxyParamCaption}\item[{int}]{key }\end{DoxyParamCaption})}
+
+
+
+Конструктор для установки ключа 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em key} & Количество столбцов таблицы \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ меньше 2 \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classz2_afd7733034ee574cbffe4d886b3197124}\label{classz2_afd7733034ee574cbffe4d886b3197124} 
+\index{z2@{z2}!decrypt@{decrypt}}
+\index{decrypt@{decrypt}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{decrypt()}{decrypt()}}
+{\footnotesize\ttfamily std\+::string z2\+::decrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{cipher\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Расшифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em cipher\+\_\+text} & Зашифрованный текст. Не должен быть пустой строкой. Должен состоять только из букв русского алфавита. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Расшифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & зашифрованный текст пустой, повреждён или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classz2_a57b31d8f4da1e6498829f6b518f24e9d}\label{classz2_a57b31d8f4da1e6498829f6b518f24e9d} 
+\index{z2@{z2}!encrypt@{encrypt}}
+\index{encrypt@{encrypt}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{encrypt()}{encrypt()}}
+{\footnotesize\ttfamily std\+::string z2\+::encrypt (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{open\+\_\+text }\end{DoxyParamCaption})}
+
+
+
+Зашифровывание 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em open\+\_\+text} & Открытый текст. Не должен быть пустой строкой. Должен состоять только из букв русского алфавита. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Зашифрованная строка 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & открытый текст пустой или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classz2_a944c2c65ddbf21bc80b028768caa7a23}\label{classz2_a944c2c65ddbf21bc80b028768caa7a23} 
+\index{z2@{z2}!getValidCipherText@{getValidCipherText}}
+\index{getValidCipherText@{getValidCipherText}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{getValidCipherText()}{getValidCipherText()}}
+{\footnotesize\ttfamily std\+::string z2\+::get\+Valid\+Cipher\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация зашифрованного текста 
+
+Проверяет шифротекст на пустоту, целостность UTF-\/8 и допустимость символов. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Зашифрованный текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенный зашифрованный текст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой, повреждён или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classz2_af9c668b71f01afdc4b00237b452e4d6d}\label{classz2_af9c668b71f01afdc4b00237b452e4d6d} 
+\index{z2@{z2}!getValidKey@{getValidKey}}
+\index{getValidKey@{getValidKey}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{getValidKey()}{getValidKey()}}
+{\footnotesize\ttfamily int z2\+::get\+Valid\+Key (\begin{DoxyParamCaption}\item[{int}]{k }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация ключа (количества столбцов) 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em k} & Исходное значение ключа \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенный ключ (k \texorpdfstring{$>$}{>}= 2) 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & ключ меньше 2 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classz2_af5a9878540901d07272468af11befefe}\label{classz2_af5a9878540901d07272468af11befefe} 
+\index{z2@{z2}!getValidOpenText@{getValidOpenText}}
+\index{getValidOpenText@{getValidOpenText}!z2@{z2}}
+\doxysubsubsection{\texorpdfstring{getValidOpenText()}{getValidOpenText()}}
+{\footnotesize\ttfamily std\+::string z2\+::get\+Valid\+Open\+Text (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Валидация открытого текста 
+
+Проверяет строку на пустоту, кратность длины 2 (UTF-\/8) и наличие только русских букв. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em s} & Открытый текст \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Проверенный открытый текст 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classcipher__error}{cipher\+\_\+error},если} & текст пустой или содержит недопустимые символы \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{z2_8h}{z2.\+h}}\item 
+\mbox{\hyperlink{z2_8cpp}{z2.\+cpp}}\end{DoxyCompactItemize}

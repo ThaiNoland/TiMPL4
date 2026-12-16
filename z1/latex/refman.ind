@@ -1,0 +1,36 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {GronsfeldCipher}, \hyperpage{8}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {GronsfeldCipher}, \hyperpage{9}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {GronsfeldCipher}, \hyperpage{9}
+  \item {getValidKey}
+    \subitem {GronsfeldCipher}, \hyperpage{10}
+  \item {getValidOpenText}
+    \subitem {GronsfeldCipher}, \hyperpage{10}
+  \item {GronsfeldCipher}, \hyperpage{7}
+    \subitem {decrypt}, \hyperpage{8}
+    \subitem {encrypt}, \hyperpage{9}
+    \subitem {getValidCipherText}, \hyperpage{9}
+    \subitem {getValidKey}, \hyperpage{10}
+    \subitem {getValidOpenText}, \hyperpage{10}
+    \subitem {GronsfeldCipher}, \hyperpage{8}
+
+  \indexspace
+
+  \item {z1.cpp}, \hyperpage{13}
+  \item {z1.h}, \hyperpage{13}
+
+\end{theindex}

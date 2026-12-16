@@ -1,0 +1,134 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>RouteCipher: Исходный файл z2.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">RouteCipher
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">z2.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="z2_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="classcipher__error.html">   20</a></span><span class="keyword">class </span><a class="code hl_class" href="classcipher__error.html">cipher_error</a> : <span class="keyword">public</span> std::invalid_argument {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">   26</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">cipher_error</a>(<span class="keyword">const</span> std::string&amp; what_arg) : std::invalid_argument(what_arg) {}</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">   32</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">cipher_error</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* what_arg) : std::invalid_argument(what_arg) {}</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>};</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="};">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="classz2.html">   42</a></span><span class="keyword">class </span><a class="code hl_class" href="classz2.html">z2</a> {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classz2.html#a74a2d048d5c6b7278f0ba732ed3f72f0">   44</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classz2.html#a74a2d048d5c6b7278f0ba732ed3f72f0">columns</a>; </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classz2.html#af9c668b71f01afdc4b00237b452e4d6d">getValidKey</a>(<span class="keywordtype">int</span> k);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    std::string <a class="code hl_function" href="classz2.html#af5a9878540901d07272468af11befefe">getValidOpenText</a>(<span class="keyword">const</span> std::string&amp; s);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    std::string <a class="code hl_function" href="classz2.html#a944c2c65ddbf21bc80b028768caa7a23">getValidCipherText</a>(<span class="keyword">const</span> std::string&amp; s);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="classz2.html#ab1fa3e71a20d273395eb229d3cd4a9e2">   73</a></span>    <a class="code hl_function" href="classz2.html#ab1fa3e71a20d273395eb229d3cd4a9e2">z2</a>() = <span class="keyword">delete</span>; </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_function" href="classz2.html#ab1fa3e71a20d273395eb229d3cd4a9e2">z2</a>(<span class="keywordtype">int</span> key);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    std::string <a class="code hl_function" href="classz2.html#a57b31d8f4da1e6498829f6b518f24e9d">encrypt</a>(<span class="keyword">const</span> std::string&amp; open_text);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    std::string <a class="code hl_function" href="classz2.html#afd7733034ee574cbffe4d886b3197124">decrypt</a>(<span class="keyword">const</span> std::string&amp; cipher_text);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>};</div>
+</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="ttc" id="aclasscipher__error_html"><div class="ttname"><a href="classcipher__error.html">cipher_error</a></div><div class="ttdoc">Класс-исключение для обработки ошибок шифрования</div><div class="ttdef"><b>Definition</b> z2.h:20</div></div>
+<div class="ttc" id="aclasscipher__error_html_a18cf27d9c2cd2538d3cb8f17e9a55f3e"><div class="ttname"><a href="classcipher__error.html#a18cf27d9c2cd2538d3cb8f17e9a55f3e">cipher_error::cipher_error</a></div><div class="ttdeci">cipher_error(const char *what_arg)</div><div class="ttdoc">Конструктор исключения с параметром типа const char*.</div><div class="ttdef"><b>Definition</b> z2.h:32</div></div>
+<div class="ttc" id="aclasscipher__error_html_aac662e216a84bfeb873303c7b88d029e"><div class="ttname"><a href="classcipher__error.html#aac662e216a84bfeb873303c7b88d029e">cipher_error::cipher_error</a></div><div class="ttdeci">cipher_error(const std::string &amp;what_arg)</div><div class="ttdoc">Конструктор исключения с параметром типа std::string.</div><div class="ttdef"><b>Definition</b> z2.h:26</div></div>
+<div class="ttc" id="aclassz2_html"><div class="ttname"><a href="classz2.html">z2</a></div><div class="ttdoc">Шифрование методом табличной маршрутной перестановки</div><div class="ttdef"><b>Definition</b> z2.h:42</div></div>
+<div class="ttc" id="aclassz2_html_a57b31d8f4da1e6498829f6b518f24e9d"><div class="ttname"><a href="classz2.html#a57b31d8f4da1e6498829f6b518f24e9d">z2::encrypt</a></div><div class="ttdeci">std::string encrypt(const std::string &amp;open_text)</div><div class="ttdoc">Зашифровывание</div><div class="ttdef"><b>Definition</b> z2.cpp:59</div></div>
+<div class="ttc" id="aclassz2_html_a74a2d048d5c6b7278f0ba732ed3f72f0"><div class="ttname"><a href="classz2.html#a74a2d048d5c6b7278f0ba732ed3f72f0">z2::columns</a></div><div class="ttdeci">int columns</div><div class="ttdoc">Количество столбцов таблицы</div><div class="ttdef"><b>Definition</b> z2.h:44</div></div>
+<div class="ttc" id="aclassz2_html_a944c2c65ddbf21bc80b028768caa7a23"><div class="ttname"><a href="classz2.html#a944c2c65ddbf21bc80b028768caa7a23">z2::getValidCipherText</a></div><div class="ttdeci">std::string getValidCipherText(const std::string &amp;s)</div><div class="ttdoc">Валидация зашифрованного текста</div><div class="ttdef"><b>Definition</b> z2.cpp:41</div></div>
+<div class="ttc" id="aclassz2_html_ab1fa3e71a20d273395eb229d3cd4a9e2"><div class="ttname"><a href="classz2.html#ab1fa3e71a20d273395eb229d3cd4a9e2">z2::z2</a></div><div class="ttdeci">z2()=delete</div><div class="ttdoc">Конструктор без параметров запрещён</div></div>
+<div class="ttc" id="aclassz2_html_af5a9878540901d07272468af11befefe"><div class="ttname"><a href="classz2.html#af5a9878540901d07272468af11befefe">z2::getValidOpenText</a></div><div class="ttdeci">std::string getValidOpenText(const std::string &amp;s)</div><div class="ttdoc">Валидация открытого текста</div><div class="ttdef"><b>Definition</b> z2.cpp:23</div></div>
+<div class="ttc" id="aclassz2_html_af9c668b71f01afdc4b00237b452e4d6d"><div class="ttname"><a href="classz2.html#af9c668b71f01afdc4b00237b452e4d6d">z2::getValidKey</a></div><div class="ttdeci">int getValidKey(int k)</div><div class="ttdoc">Валидация ключа (количества столбцов)</div><div class="ttdef"><b>Definition</b> z2.cpp:16</div></div>
+<div class="ttc" id="aclassz2_html_afd7733034ee574cbffe4d886b3197124"><div class="ttname"><a href="classz2.html#afd7733034ee574cbffe4d886b3197124">z2::decrypt</a></div><div class="ttdeci">std::string decrypt(const std::string &amp;cipher_text)</div><div class="ttdoc">Расшифровывание</div><div class="ttdef"><b>Definition</b> z2.cpp:88</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>
